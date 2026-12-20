@@ -460,3 +460,6 @@ PRODUCT_EXTRA_STUB_LIBRARIES += \
     libandroid \
     libcamera_client \
     libstdc++
+
+# crDroid face unlock
+TARGET_FACE_UNLOCK_SUPPORTED := true
