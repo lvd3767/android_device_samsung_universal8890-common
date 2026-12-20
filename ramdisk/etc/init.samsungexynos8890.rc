@@ -971,9 +971,11 @@ on fs
     write /sys/devices/system/cpu/cpu0/cpufreq/interactive/target_loads "75 1170000:85"
     write /sys/devices/system/cpu/cpu0/cpufreq/interactive/above_hispeed_delay "19000 1274000:39000"
     write /sys/devices/system/cpu/cpu4/cpufreq/interactive/hispeed_freq 1248000
-    write /sys/devices/system/cpu/cpu4/cpufreq/interactive/go_hispeed_load 89
+    write /sys/devices/system/cpu/cpu4/cpufreq/interactive/go_hispeed_load 80
     write /sys/devices/system/cpu/cpu4/cpufreq/interactive/target_loads "80 1040000:81 1352000:87 1664000:90"
-    write /sys/devices/system/cpu/cpu4/cpufreq/interactive/above_hispeed_delay "59000 1248000:79000 1664000:19000"
+    write /sys/devices/system/cpu/cpu4/cpufreq/interactive/above_hispeed_delay "19000"
+    write /sys/kernel/hmp/up_threshold 400
+    write /sys/kernel/hmp/down_threshold 150
 
 
     # Copy DRM Key
