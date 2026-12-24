@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="updater_server_url" translatable="false">https://raw.githubusercontent.com/lvd3767/android_vendor_crDroidOTA/unofficial/{device}.json</string>
+    <string name="updater_changelog_url" translatable="false">https://raw.githubusercontent.com/lvd3767/android_vendor_crDroidOTA/unofficial/{device}_changelog.txt</string>
+</resources>
